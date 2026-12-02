@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0; 
+}
+.position{
+    width: 250px;
+    height: 350px;
+    border: 1px solid black;
+    position: relative;
+}
+.position img {
+width:100%;
+}
+h3{
+    background-color: lightcyan;
+}
+.position .heart-icon{
+    width: 20%;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+}
